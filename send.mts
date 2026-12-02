@@ -42,8 +42,10 @@ if (values.dry) {
 if (values.exclude) {
   console.log(`Excluding emails from ${values.exclude}`);
 }
-const excludeFile = values.exclude ? await fs.readFile(values.exclude, {encoding: "utf-8"}) : "";
-const excludes = excludeFile.split("\n")
+const excludeFile = values.exclude
+  ? await fs.readFile(values.exclude, { encoding: "utf-8" })
+  : "";
+const excludes = excludeFile.split("\n");
 
 try {
   await fs.access(path.resolve("content", emailName));
@@ -70,11 +72,10 @@ for (const assetName of assets) {
 
 const { html, errors, json } = await mjml2html(
   mjml,
-  makeOptions(mjmlPath,
-    includePath, {
-      include_footer: true,
-      static_url: PRODUCTION_URL,
-      permalink: `${PRODUCTION_URL}/${emailName}`,
+  makeOptions(mjmlPath, includePath, {
+    include_footer: true,
+    static_url: PRODUCTION_URL,
+    permalink: `${PRODUCTION_URL}/${emailName}`,
   }),
 );
 if (errors.length) {
@@ -128,7 +129,11 @@ if (values.test) {
   process.exit();
 }
 
-if (await confirm({ message: `Send real email?${values.dry ? " (dry run)" : ""}` })) {
+if (
+  await confirm({
+    message: `Send real email?${values.dry ? " (dry run)" : ""}`,
+  })
+) {
   console.log("Fetching contact list...");
   const contactsTable = new AirtableBase("emails").table("contacts");
   const contacts = (
@@ -138,21 +143,21 @@ if (await confirm({ message: `Send real email?${values.dry ? " (dry run)" : ""}`
         fields: ["email"],
       })
       .all()
-  ).map((record) => contactsTable.normalize(record).email)
+  ).map((record) => contactsTable.normalize(record).email);
   // const contacts: string[] = JSON.parse(
   //   await fs.readFile("spam-resend-2026-10-20.json", { encoding: "utf-8" }),
   // );
 
   console.log(`Found ${contacts.length} contacts`);
   if (values.exclude) {
-    console.log(`Excluding ${excludes.length} contacts`)
+    console.log(`Excluding ${excludes.length} contacts`);
   }
 
   const messages = contacts
     .filter((toEmail) => !excludes.includes(toEmail))
     .map((toEmail) => createMessage(toEmail));
 
-  const chunkSize = 50;
+  const chunkSize = 75;
   const intervalMinutes = 1;
   const throttle = throttledQueue({
     maxPerInterval: 1,

@@ -1,0 +1,366 @@
+<mjml dir="ltr" lang="en" owa="desktop" version="4.14.1">
+  <!-- Based on Mailjet's "New Year Newsletter" template -->
+  <mj-head>
+    <mj-title>Sunday, Dec 6: Coat Collection & Free Store</mj-title>
+    <mj-preview>You’re invited to Bed-Stuy Survival Collective’s Fall Harvest free store and coat collection!</mj-preview>
+    <mj-style inline="inline">
+      a {
+        text-decoration: underline;
+      } 
+      .text-content { 
+        font-family: Arial, Helvetica, sans-serif; 
+        font-size: 16px; 
+        line-height: 1.5; 
+      }
+      .text-content-bold {
+        font-weight: bold;
+      }
+      .text-content-italic {
+        font-style: italic;
+      }
+      .text-content-dark {
+        color: #3b3e40;
+      } 
+      .text-content-light {
+        color: #ffffff;
+      }
+      a {
+        color: #c16912;
+      }
+    </mj-style>
+    <mj-raw>
+      <meta name="color-scheme" content="light dark" />
+      <meta name="supported-color-schemes" content="light dark" />
+      <style type="text/css">
+        :root {
+          color-scheme: light dark;
+          supported-color-schemes: light dark;
+        }
+      </style>
+    </mj-raw>
+  </mj-head>
+  <mj-body background-color="#F2F2F2">
+    <mj-section padding="0px 0px 0px 0px" text-align="center">
+      <mj-column>
+        <mj-text
+          font-family="Helvetica, Arial, sans-serif"
+          padding="4px 10px 4px 10px"
+        >
+          <p style="text-align: center; margin: 10px 0">
+            <span
+              style="
+                line-height: 23px;
+                letter-spacing: normal;
+                font-size: 14px;
+                color: #3b3e40;
+                text-align: left;
+                font-family: Arial;
+              "
+              >December 2026 &nbsp;|&nbsp;
+            </span>
+            <a href="<%= it.permalink %>" target="_blank">
+              <span
+                style="
+                  line-height: 23px;
+                  letter-spacing: normal;
+                  font-size: 14px;
+                  color: #626DCB;
+                  font-family: Arial;
+                "
+              >
+                <b><u>View in your browser</u></b>
+              </span>
+            </a>
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section
+      background-color="#ffc476"
+      padding="12px 24px 6px 18px"
+      text-align="center"
+    >
+      <mj-group vertical-align="top">
+        <mj-column width="50%" vertical-align="middle">
+          <mj-image
+            align="left"
+            alt="Bed-Stuy Survival Collective logo"
+            border="none"
+            padding="0px 0px 0px 0px"
+            src="<%= it.static_url %>/bssc_logo_black.png"
+            target="_blank"
+            width="150px"
+            title=""
+          />
+        </mj-column>
+        <mj-column width="50%" vertical-align="top">
+          <mj-spacer height="50px" />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <mj-section
+      background-color="#ffc476"
+      padding="0px 0px 18px 0px"
+      text-align="center"
+    >
+      <mj-column>
+        <mj-image
+          align="center"
+          alt="TODO"
+          border="none"
+          padding="0px 0px 0px 0px"
+          max-height="80%"
+          src="free_store.png"
+          href=""
+          target="_blank"
+          title=""
+        ></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#ffffff" padding="16px 24px 0px 24px">
+      <mj-column>
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          padding="0px 12px 8px 12px"
+        >
+          <h2
+            class="text-content text-content-dark"
+            style="font-size: 24px; margin-top: 8px; margin-bottom: 16px"
+          >
+            You’re invited to Bed-Stuy Survival Collective’s Fall Harvest free store and coat collection!
+          </h2>
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            Join us this Sunday, December 6th for our Fall Harvest Free Store & Coat Collection 
+            from 2 to 4 pm at Herbert Von King Park. 
+          </p>
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            BSSC will be at the Marcy / Greene Ave corner inside the park. Stop by to shop our Free Store 
+            which will include baby essentials like diapers and formula, hygiene and home care items like 
+            soap and paper towels, COVID-19 rapid tests and face masks, and homemade hot meals like soups 
+            and vegetarian chili. We'll also have political education zines and information 
+            on BSSC’s ongoing work. Everything is free to all while supplies last.
+          </p>
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            <strong>We will also be collecting winter gear this Sunday!</strong> Drop off coats, jackets, hats, 
+            gloves, and scarves to donate and/or come pick some gear up for yourself.
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section 
+      background-color="#ffffff"
+      padding="0px 24px 0px 24px"
+      text-align="center"
+    >
+      <mj-column border="6px dashed #eb8d32" padding="0px 0px 12px 0px">
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          align="center"
+          padding="0"
+        >
+          <p
+            class="text-content text-content-dark text-content-bold"
+            style="margin-top: 20px; margin-bottom: 8px"
+          >
+            We need volunteers, including drivers with cars!
+          </p>
+        </mj-text>
+        <mj-button 
+          background-color="#eb8d32" 
+          color="#000000"
+          font-size="16px" 
+          font-family="Helvetica, Arial, sans-serif" 
+          font-weight="bold"
+          border-radius="8px"
+          href="https://docs.google.com/forms/d/e/1FAIpQLScH98mLg3sJa8saEYEfEg6NEGxyiWuunS1RO1AvWej-_s8o6g/viewform"
+          target="_blank"
+        >Sign up to volunteer here</mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#ffffff" padding="12px 24px 0px 24px">
+      <mj-column>
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          padding="0px 12px 0px 12px"
+        >
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 8px"
+          >
+            Please note that we will not have grocery items at this event. The food distribution portion 
+            of the Fall Harvest happened on Monday 11/23 after we had to change up our original event 
+            plans due to forecasted rain. If you need food support, please check out our 
+            <a href="https://www.instagram.com/p/DQ0L-yZDEMl/" target="_blank" style="color: #c16912">“Free Food Resources in Bed-Stuy”</a>
+            guide. We will have a lot of other resources and delicious hot food to share 💜
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section
+      background-color="#ffffff"
+      padding="0px 8px 0px 8px"
+      text-align="center"
+    >
+      <mj-column>
+        <mj-image
+          align="center"
+          alt="3 photos from our 11/23 fall harvest event, left to right: winter squash and jugs of milk, volunteers distributing tomatoes, hand drawn signs reading 'one bird per person' "
+          border="none"
+          padding="0px 0px 0px 0px"
+          max-height="80%"
+          src="fall_harvest_11-23.png"
+          href=""
+          target="_blank"
+          title=""
+        ></mj-image>
+        <mj-text>
+          <p
+            class="text-content text-content-dark"
+            style="text-align: right; font-size: 13px; opacity: 0.6; margin-top: 0; margin-bottom: 0"
+          >
+            photos from our 11/23 event
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#ffffff" padding="12px 24px 0px 24px">
+      <mj-column>
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          padding="0px 12px 12px 12px"
+        >
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 0; margin-bottom: 16px"
+          >
+            THANK YOU to everyone who supported the Fall Harvest Turkey & Food Distro! We were able to provide about 
+            200 individuals with either a turkey or chicken from 
+            <a href="https://brooklynsupportedagriculture.com/" target="_blank" style="color: #c16912">Brooklyn Supported Agriculture</a> 
+            thanks to many small individual donors. 
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#ffc476" padding="4px 24px 0px 24px">
+      <mj-column>
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          padding="8px 36px 12px 36px"
+        >
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 8px; margin-bottom: 16px; color: #111111; text-align: center"
+          >
+            if you'd like to help us replenish our community fund, here's how you can chip in:
+          </p>
+          <p
+            class="text-content text-content-dark text-content-bold"
+            style="margin-top: 16px; margin-bottom: 8px; color: #111111; text-align: center"
+          >
+            Venmo:  <a href="https://account.venmo.com/u/bedstuystrong" 
+            target="_blank" style="color: #111111">@bedstuystrong</a>
+            <br>
+            Cashapp: <a href="https://cash.app/$bedstuystrong" 
+            target="_blank" style="color: #111111">$bedstuystrong</a>
+            <br>
+            Zelle: fund<span>@</span>bedstuystrong<span>.</span>com
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section 
+      background-color="#ffffff"
+      padding="24px 24px 12px 24px"
+      text-align="center"
+    >
+      <mj-column border="6px dotted #ffc476" padding="4px 24px 4px 24px">
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          align="center"
+          padding="0"
+        >
+          <p
+            class="text-content text-content-dark text-content-bold"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            BSSC Fall Harvest Free Store & Coat Collection<br />
+            Sunday, December 6, 2-4pm<br />
+            Herbert Von King Park (Marcy / Greene Ave)
+          </p>
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            masks required and provided.<br />extra seating available by asking a BSSC organizer.
+          </p>
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px; margin-left: 24px; margin-right: 24px"
+          >
+            for questions, reply to this email or ask in the #fallharvest channel on Slack
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#ffffff" padding="0px 24px 0px 24px">
+      <mj-column>
+        <mj-text
+          css-class="text-content text-content-dark"
+          font-family="Helvetica, Arial, sans-serif"
+          padding="0px 12px 12px 12px"
+        >
+          <p
+            class="text-content text-content-dark"
+            style="margin-top: 16px; margin-bottom: 16px"
+          >
+            P.S. If you missed it, <a href="https://newsletter.bedstuystrong.com/2026-07-31-summer-party-rename/#bssc" target="_blank" style="color: #c16912">Bed-Stuy Strong is now Bed-Stuy Survival Collective</a>.
+          </p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section 
+      background-color="#dddddd"
+      padding="20px 30px 20px 30px"
+    >
+      <mj-group vertical-align="middle">
+        <mj-column vertical-align="middle" width="33%">
+          <mj-text
+            css-class="text-content text-content-dark"
+            font-family="Helvetica, Arial, sans-serif"
+            padding="0px 10px 0px 10px"
+          >
+            <p
+              class="text-content text-content-light"
+              style="
+                color: #3b3e40;
+                text-align: left;
+                margin: 10px 0;
+              "
+            >
+              <b>Keep in touch</b>
+            </p>
+          </mj-text>
+        </mj-column>
+        <mj-column vertical-align="middle" width="67%">
+          <mj-include path="../../includes/social.mjml" />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <mj-include path="../../includes/footer.mjml" />
+  </mj-body>
+</mjml>
